@@ -2,10 +2,14 @@
 
 <p align="center"><img src="logo.png" alt="Awesome Finder" width="600"></p>
 
-AwesomeFinder is for checking versions of QuickTime movies. Compare plays a reference and the version under review side by side, in sync; Difference stacks every version over what they share, so what changed lights up.
+AwesomeFinder checks versions of a movie against a reference.
+
+Open a folder and each movie is compared with the reference, with any difference in resolution, frame rate or length flagged. Compare plays two movies side by side, in sync. Difference overlays the versions and highlights where they differ.
+
+It also has a more awesome renamer: build a name from steps you can reorder, see every new name before anything changes, and undo with ⌘Z.
+
+Supports HEVC, H.264 and ProRes.
 
 ### ⬇ [Download AwesomeFinder](https://github.com/emmettjez/awesomefinder-releases/releases/latest/download/awesomefinder-latest.pkg)
 
-macOS, Apple silicon. Open the `.pkg` — it installs into your Applications folder and asks for no password.
-
-When a new version is out, AwesomeFinder asks when you open it. You should only need to download it once.
+Requires a Mac with Apple silicon. Open the `.pkg` to install AwesomeFinder in your Applications folder; no password is required. AwesomeFinder checks for updates when it opens.
