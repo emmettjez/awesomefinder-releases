@@ -1,6 +1,6 @@
 # AwesomeFinder
 
-<p align="center"><img src="logo.png" alt="Awesome Finder" width="600"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark.png"><img src="logo.png" alt="Awesome Finder" width="720"></picture></p>
 
 AwesomeFinder checks versions of a movie against a reference.
 
