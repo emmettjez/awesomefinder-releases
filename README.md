@@ -6,7 +6,7 @@ AwesomeFinder is an awesomer way to check your renders.
 
 Open a folder and each movie is compared with the reference, with any difference in resolution, frame rate, color tagging, or length flagged. Compare mode plays two movies side by side, in sync. Difference mode overlays the versions and highlights where they differ.
 
-It also has a more awesome renamer.
+It also has a more awesome renamer and color tag tool.
 
 Supports HEVC, H.264, ProRes, and common image formats.
 
